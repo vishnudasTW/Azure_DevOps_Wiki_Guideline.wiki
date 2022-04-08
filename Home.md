@@ -38,12 +38,38 @@
 
 ## 4.Review
 
-. Arrange a meeting with the Author or Reviewer (SME) to review the document.
+* Arrange a meeting with the Author or Reviewer (SME) to review the document.
 
-.
+Or 
 
-Send an Email, attaching the draft to the Author or Reviewer (SME) to review the document
+* Send an Email, attaching the draft to the Author or Reviewer (SME) to review the document (Recommended if the document contains more pages).
 
-(suggested if the document contains more pages).
+* Ask the reviewer to highlight or comment on the changes. 
 
-Ask the reviewer to highlight or comment on the changes. Make corrections or modifications according to the review suggestions
+* Make corrections or modifications according to the review suggestions 
+
+* If required, continue the document review again and finalize if the document is perfect.
+
+
+## 5. Wiki Migration
+
+
+
+* Once the draft is ready for publishing, migrate the content to the Wiki page of the concerned project.
+* Create a page or subpage as required.
+
+* Prepare the TOC by using the Wiki markdown option.
+
+* Include the Author and Reviewer and the Technical Writer details in the beginning of the document page. .
+
+* Include if any related documents/links/images/screenshots/videos are part of the document. 
+
+* Refer Wiki Markdown cheat sheet or help section of Azure DevOps for any Markdown related doubts.
+
+## 6.Finishing the documentation
+
+* Inform the concerned team/engineers/managers that the documentation task has finished, and the document has been published.
+
+* Add the title of the page and link to the Index page.
+
+* Close the issue or Task in boards and move to the Completed section in boards.
