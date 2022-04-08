@@ -26,17 +26,17 @@
 * Move the issue or Task in boards from the Parking lot to In Progress.
 
 
-## Draft copy preparation
+## 3. Draft copy preparation
 
-. Use meeting recordings for the draft document preparation.
+* Use meeting recordings for the draft document preparation.
 
-Include the related documents/links/images/screenshots/videos if needed for the draft. Highlight or mark the points that need more clanty or need to be discussed more.
+* Include the related documents/links/images/screenshots/videos if needed for the draft. Highlight or mark the points that need more clarity or need to be discussed more.
 
-Save as word document, PDF, or any other formats as required.
+* Save as word document, PDF, or any other formats as required.
 
-.
 
-Review
+
+## 4.Review
 
 . Arrange a meeting with the Author or Reviewer (SME) to review the document.
 
