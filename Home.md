@@ -36,7 +36,7 @@
 
 
 
-## 4.Review
+## 4. Review
 
 * Arrange a meeting with the Author or Reviewer (SME) to review the document.
 
@@ -66,7 +66,7 @@ Or
 
 * Refer Wiki Markdown cheat sheet or help section of Azure DevOps for any Markdown related doubts.
 
-## 6.Finishing the documentation
+## 6. Finishing the documentation
 
 * Inform the concerned team/engineers/managers that the documentation task has finished, and the document has been published.
 
