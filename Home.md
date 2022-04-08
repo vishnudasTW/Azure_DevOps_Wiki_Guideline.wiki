@@ -1,3 +1,14 @@
+# Document Development Life Cycle (DDLC) 
+
+![Document Development Life Cycle (DDLC) ](http://www.uttunga-group.com/public/webassets/images/tech/ContentImages/1.png)
+
+
+
+
+
+
+
+
 # Documentation process
 
 ## 1. Getting a documentation task
