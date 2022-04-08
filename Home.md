@@ -8,7 +8,7 @@
 
 * Add comments regarding the updates and create sub-tasks if needed.
 
-## 1. Knowledge transfer sessions
+## 2. Knowledge transfer sessions
 
 * The SME will be considered as the Author and Reviewer The person, who prepares the technical document is considered as the Technical Writer
 
