@@ -1,6 +1,6 @@
 # Documentation process
 
-## Getting a documentation task
+## 1. Getting a documentation task
 
 * Get a documentation task as an Issue or Task (New Item) in the Azure DevOps-Boards section.
 
@@ -8,7 +8,7 @@
 
 * Add comments regarding the updates and create sub-tasks if needed.
 
-## Knowledge transfer sessions
+## 1. Knowledge transfer sessions
 
 * The SME will be considered as the Author and Reviewer The person, who prepares the technical document is considered as the Technical Writer
 
