@@ -2,11 +2,13 @@
 
 ## 1. Getting a documentation task
 
-* Get a documentation task as an Issue or Task (New Item) in the Azure DevOps-Boards section.
+* Get a new documentation task as an **Issue** or **Task** (New Item) in the **Azure DevOps > Boards** section.
 
-* Assign the issue or Task to the Technical Writer, who is handling the assigned documentation.
+* Assign the **Issue** or **Task** to the Technical Writer.
 
-* Add comments regarding the updates and create sub-tasks if needed.
+* Update the documentation progress in **Comments** section.
+
+* Create **Sub-tasks** (Child-tasks) if needed.
 
 ## 2. Knowledge transfer sessions
 
