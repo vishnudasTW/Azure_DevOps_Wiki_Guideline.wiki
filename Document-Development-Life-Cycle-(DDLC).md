@@ -4,5 +4,5 @@
 
 The **Document Development Life Cycle** describes the process involved in creating a technical document. In an organization, the Document Development Life Cycle operates concurrently with the Software Development Life Cycle. In order to set up a process for producing new technical documents and maintaining current ones, an organization must use the DDLC process.
 
-Technical Writers (TWs) are responsible for implementing the DDLC process in an organization. Technical Writers are also referred to as Information Developers and Technical Communicators.
+Technical Writers (TWs) are responsible for implementing the DDLC process in an organization. Technical Writers are also referred to as Information Developers or Technical Communicators.
 
